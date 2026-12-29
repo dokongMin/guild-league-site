@@ -27,7 +27,7 @@
     <div class="card">
       <h2 style="margin-top:0">문의하기</h2>
       <p>이메일: <a href="mailto:{{CONTACT_EMAIL}}?subject=%5B%EA%B8%B8%EB%93%9C%20%EB%A6%AC%EA%B7%B8%20%EB%A7%A4%EB%8B%88%EC%A0%80%5D%20%EB%AC%B8%EC%9D%98"><strong>{{CONTACT_EMAIL}}</strong></a></p>
-      <p>버그 제보, 의견, 바랐으면 하는 기능 모두 받아요. 개발자 한 사람이 직접 읽고 답해요.
+      <p>버그 제보, 의견, 있었으면 하는 기능 모두 받아요. 개발자 한 사람이 직접 읽고 답해요.
         문의하실 때 아래를 함께 적어 주시면 빨리 확인할 수 있어요.</p>
       <ul>
         <li>iPhone 모델과 iOS 버전 (설정 → 일반 → 정보)</li>
@@ -40,35 +40,56 @@
 
     <details open>
       <summary>게임은 어디에 저장되나요?</summary>
-      <p>게임 진행은 이 iPhone 안에만 저장돼요. 경기를 마칠 때마다 자동으로 저장되고, 앱을 닫았다 열어도 이어서 할 수 있어요.
-        계정이나 서버 저장(클라우드 저장)은 없어서, 개발자도 이용자의 저장을 볼 수 없어요.</p>
+      <p>게임 진행은 이 iPhone 에 저장돼요. 하는 동안 자동으로 저장되고, 앱을 닫았다 열어도 이어서 할 수 있어요.</p>
+      <p>iCloud 를 쓰고 있다면 사본이 이용자의 iCloud 에도 저장돼요. 게임 안 설정 창 아래에 “iCloud 저장 켜짐”이 보이면 켜진 거예요.
+        개발자는 이용자의 저장을 볼 수 없어요.</p>
     </details>
 
     <details>
       <summary>새 iPhone 으로 바꾸면 진행이 옮겨지나요?</summary>
-      <p>게임 자체에는 계정이나 클라우드 저장이 없어서, 다른 기기에서 앱을 새로 설치하면 처음부터 시작해요.
-        게임 진행은 iPhone 의 백업에 함께 들어가므로, <strong>iCloud 백업이나 컴퓨터 백업으로 새 iPhone 을 복원</strong>하거나
-        <strong>iPhone 에서 iPhone 으로 옮기기</strong>를 쓰면 함께 옮겨질 수 있어요. 이 방법으로 옮겨진다는 보장은 할 수 없어요.</p>
+      <p>같은 Apple 계정으로 iCloud 를 쓰면 이어서 할 수 있어요.</p>
+      <ol>
+        <li>쓰던 iPhone 에서 게임을 열고 홈 화면으로 나와요. 인터넷에 연결된 채로 잠시 기다려요.</li>
+        <li>새 iPhone 에 게임을 설치하고 열어요. 첫 화면에 길드가 나오면 이어하기를 눌러요.</li>
+      </ol>
+      <p>바로 나오지 않을 수 있어요. 언제 도착하는지는 iOS 가 정해요. 잠시 뒤 게임을 다시 열어 주세요.</p>
       <p>개발자에게는 이용자의 저장이 없어서, 잃어버린 진행을 대신 되살려 드릴 수는 없어요.</p>
     </details>
 
     <details>
+      <summary>“이어서 할 길드를 고르세요” 창이 나와요.</summary>
+      <p>이 기기와 iCloud 에 서로 다른 진행이 있을 때 나와요. 길드 이름, 시즌과 라운드를 보고 하나를 골라 주세요.
+        고르지 않은 길드는 게임에서 이어서 할 수 없으니 확인한 뒤에 눌러 주세요.</p>
+    </details>
+
+    <details>
+      <summary>iCloud 저장이 안 되는 것 같아요.</summary>
+      <ul>
+        <li>iPhone 의 설정 → 맨 위 이름 → iCloud 에서 로그인되어 있는지, 이 게임이 켜져 있는지 확인해요.</li>
+        <li>인터넷에 연결한 뒤 게임을 다시 열어요.</li>
+        <li>“앱 업데이트 필요”가 보이면 App Store 에서 게임을 업데이트해요.</li>
+      </ul>
+      <p>iCloud 를 쓰지 않아도 게임은 그대로 할 수 있어요.</p>
+    </details>
+
+    <details>
       <summary>앱을 지웠다가 다시 설치하면요?</summary>
-      <p>앱을 지우면 기기 안의 게임 진행과 설정이 함께 지워지고, 다시 설치하면 처음부터 시작해요.
+      <p>앱을 지우면 기기 안의 게임 진행과 설정이 지워져요. iCloud 에 사본이 있으면 다시 설치한 뒤 이어서 할 수 있어요.
+        iCloud 를 쓰지 않았다면 처음부터 시작해요.
         전체판을 샀다면 구매는 Apple 계정에 남아 있으니 아래 <strong>구매 복원</strong>으로 되찾을 수 있어요.</p>
     </details>
 
     <details>
       <summary>처음부터 다시 하고 싶어요.</summary>
       <p>게임 안 <strong>설정 → 저장 데이터 삭제</strong>를 눌러요. 되돌릴 수 없어서 한 번 더 눌러야 지워져요.
-        구매한 전체판은 그대로 남아요.</p>
+        그 길드의 iCloud 사본도 함께 지워져요. 구매한 전체판은 그대로 남아요.</p>
     </details>
 
     <details>
       <summary>전체판을 샀는데 열리지 않아요 / 구매를 복원하고 싶어요.</summary>
       <ol>
         <li>전체판을 산 것과 <strong>같은 Apple 계정</strong>으로 로그인돼 있는지 확인해요 (설정 → 맨 위 이름 → 미디어 및 구입 항목).</li>
-        <li>게임 안 전체판 안내 화면에서 <strong>구매 복원</strong>을 눌러요.</li>
+        <li>게임 안 <strong>설정</strong>이나 전체판 화면에서 <strong>구매 복원</strong>을 눌러요.</li>
         <li>인터넷 연결을 확인하고 잠시 뒤 다시 시도해요. 구매 확인에는 App Store 연결이 필요해요.</li>
       </ol>
       <p>전체판은 한 번 사면 같은 Apple 계정의 기기에서 다시 돈을 내지 않고 복원할 수 있어요.
@@ -84,7 +105,7 @@
 
     <details>
       <summary>인터넷이 꼭 있어야 하나요?</summary>
-      <p>아니요. 게임은 인터넷 없이 할 수 있어요. 전체판 구매와 구매 복원을 할 때만 App Store 연결이 필요해요.</p>
+      <p>아니요. 게임은 인터넷 없이 할 수 있어요. 전체판 구매와 구매 복원, iCloud 저장에만 인터넷이 필요해요.</p>
     </details>
 
     <details>
@@ -102,8 +123,11 @@
       <h2>Support (English)</h2>
       <p>Contact: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a> — please include your iPhone model, iOS version, and the game version shown in the in-game Settings.</p>
       <ul>
-        <li><strong>Saves</strong> are stored only on your iPhone (no account, no cloud save). They may move to a new iPhone through an iCloud/computer backup restore or Quick Start, but this is not guaranteed. Deleting the app deletes your progress.</li>
-        <li><strong>Restore Purchases</strong>: sign in with the same Apple Account used to buy the Full Version, then tap “구매 복원” (Restore Purchases) on the in-game Full Version screen.</li>
+        <li><strong>Saves</strong> are stored on your iPhone. If you use iCloud, a copy is also kept in your own iCloud, so you can continue after reinstalling or on a new iPhone with the same Apple Account. It can take a while to arrive; if your guild does not appear, connect to the internet and open the game again later.</li>
+        <li>If this iPhone and iCloud hold different progress, the game asks which guild to continue. The one you do not choose can no longer be played in the game.</li>
+        <li>To delete your progress, use Settings → “저장 데이터 삭제” (Delete saved data) in the game. It also removes that guild’s iCloud copy. Deleting the app alone leaves the iCloud copy.</li>
+        <li>You can play without iCloud. The developer cannot see or recover your saves.</li>
+        <li><strong>Restore Purchases</strong>: sign in with the same Apple Account used to buy the Full Version, then tap “구매 복원” (Restore Purchases) in Settings or on the in-game Full Version screen.</li>
         <li><strong>Refunds</strong> are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
       </ul>
     </section>

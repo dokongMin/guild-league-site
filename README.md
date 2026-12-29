@@ -5,7 +5,7 @@
 | 파일 | 용도 | App Store Connect 칸 |
 |---|---|---|
 | `index.html` | 게임 소개 + App Store 링크(출시 전엔 "곧 나와요") | 마케팅 URL (선택) |
-| `privacy.html` | 개인정보 처리방침 (한국어 + English summary), 시행일 2026-12-20 | **개인정보 처리방침 URL (필수)** |
+| `privacy.html` | 개인정보 처리방침 (한국어 + English summary), 시행일 2026-12-29 | **개인정보 처리방침 URL (필수)** |
 | `support.html` | 지원·FAQ·문의 이메일 (한국어 + 짧은 English) | **지원 URL (필수)** |
 | `style.css` | 공용 스타일 (시스템 글꼴, 다크 모드, 모바일) | — |
 
